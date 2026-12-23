@@ -8,12 +8,18 @@ Software Engineer at **Odoo** in Belgium, working on HR and payroll in Python, J
 
 27 jobs and 1,586 hours on [Upwork](https://www.upwork.com/freelancers/ramezn3), with 100% Job Success.
 
-The largest was a survey-analytics SaaS for an Australian company: serverless AWS back end (CDK, Lambda, DynamoDB), React and TypeScript apps, and a document search (RAG) pipeline that feeds AI-written reports. I also built mobile apps in React Native and native Android. Client code stays private.
+The largest was a survey-analytics SaaS for an Australian company: serverless AWS back end (CDK, Lambda, DynamoDB), React and TypeScript apps, and a document search (RAG) pipeline that feeds AI-written reports. Its code is private. I also built mobile apps in React Native and native Android.
 
 ## Projects
 
-- [Water Sort Puzzle Solver](https://github.com/ramezlahzy/AI_Bros): Java search agent comparing BFS, DFS, uniform-cost, greedy and A*
-- [Octree](https://github.com/ramezlahzy/Octree): spatial index in Java, from a database engine project
+**Course projects**
+- [Database Engine](https://github.com/ramezlahzy/database-engine): relational engine in Java with pages on disk and a three-dimensional index, built with one teammate
+- [Water Sort Puzzle Solver](https://github.com/ramezlahzy/water-sort-solver): Java search agent comparing BFS, DFS, uniform-cost, greedy and A*, built in a team of five
+- [Ride-Hailing API](https://github.com/ramezlahzy/ride-hailing-api): Spring Boot REST API on PostgreSQL and MongoDB, built with one teammate
+
+**Larger university team projects**
+- [Facebook Replica](https://github.com/mariamhmostafa/Facebook-Replica): Spring Boot microservices. I worked on Docker Compose, Kubernetes, RabbitMQ and the integration tests.
+- [Virtual Clinic](https://github.com/advanced-computer-lab-2023/Clinic): TypeScript and MERN stack. I built the video calls and parts of the registration and admin screens.
 
 ## Background
 
